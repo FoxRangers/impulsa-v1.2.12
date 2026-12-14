@@ -1,0 +1,50 @@
+/* Estilos del editor de bloques para que el contenido se vea como en la web. */
+body,
+.editor-styles-wrapper {
+	font-family: "Archivo", system-ui, sans-serif;
+	font-size: 1.0625rem;
+	line-height: 1.6;
+	color: #16202a;
+}
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4 {
+	font-weight: 750;
+	line-height: 1.08;
+	letter-spacing: -0.02em;
+}
+.editor-styles-wrapper a { color: #12314f; }
+.editor-styles-wrapper blockquote { border-left: 4px solid #f47b20; padding-left: 1.5em; }
+.editor-styles-wrapper .wp-block-button__link { background: #12314f; color: #fff; border-radius: 4px; font-weight: 700; }
+
+/* Secciones Impulsa dentro del editor */
+.editor-styles-wrapper .impulsa-block-preview { position: relative; margin-top: 0; margin-bottom: 0; }
+.editor-styles-wrapper .impulsa-block-preview > .components-disabled > div > .section,
+.editor-styles-wrapper .impulsa-block-preview .hero,
+.editor-styles-wrapper .impulsa-block-preview .cta-band { margin: 0; }
+.editor-styles-wrapper .impulsa-hint {
+	position: absolute; z-index: 5; top: 12px; right: 12px;
+	padding: 8px 12px; border: 0; border-radius: 4px; cursor: pointer;
+	background: #16202a; color: #fff; font: 600 13px/1.3 system-ui, sans-serif;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+.editor-styles-wrapper .impulsa-hint::after { content: " ›"; color: #f47b20; }
+.editor-styles-wrapper .section--free .free-content { min-height: 60px; }
+.editor-styles-wrapper .wp-block.alignfull.impulsa-block-preview,
+.editor-styles-wrapper .wp-block.alignfull.section--free { max-width: none; }
+.editor-styles-wrapper .is-root-container > .wp-block[data-align="full"] { margin-top: 0; margin-bottom: 0; }
+
+/* El CSS del escritorio de WordPress trae reglas para ".wrap h1" que chocan con el ".wrap" del tema. */
+.editor-styles-wrapper .wrap h1.hero__title {
+	font-size: clamp(2.4rem, 1.3rem + 4vw, 4.5rem);
+	font-weight: 800;
+	line-height: 1;
+	margin: 0 0 1.5rem;
+	padding: 0;
+}
+.editor-styles-wrapper .wrap { margin-top: 0; margin-bottom: 0; }
+
+/* Bloques dentro de las secciones: mismo ancho que en la web */
+.editor-styles-wrapper .cluster-slot > .wp-block,
+.editor-styles-wrapper .free-content > .wp-block { max-width: none; margin-left: 0; margin-right: 0; }

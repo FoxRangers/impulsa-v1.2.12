@@ -1,0 +1,96 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "orbital/cluster",
+	"version": "3.1.0",
+	"title": "Clúster",
+	"category": "impulsa",
+	"icon": "grid-view",
+	"description": "Cuadrícula de tarjetas con imagen destacada que enlazan a proyectos, páginas, páginas hijas, entradas, categorías, etiquetas o enlaces personalizados.",
+	"keywords": [
+		"cluster",
+		"clúster",
+		"proyectos",
+		"páginas",
+		"silo",
+		"enlaces",
+		"grid",
+		"entradas"
+	],
+	"textdomain": "impulsa",
+	"attributes": {
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"rows": {
+			"type": "number",
+			"default": 9
+		},
+		"display": {
+			"type": "string",
+			"default": ""
+		},
+		"display_setting": {
+			"type": "array",
+			"default": []
+		},
+		"orderby": {
+			"type": "string",
+			"default": "date"
+		},
+		"excerpt": {
+			"type": "string",
+			"default": "none"
+		},
+		"headings": {
+			"type": "string",
+			"default": "h3"
+		},
+		"links": {
+			"type": "string",
+			"default": "follow"
+		},
+		"target": {
+			"type": "string",
+			"default": "_self"
+		},
+		"thumbnailSize": {
+			"type": "string",
+			"default": "impulsa-card"
+		},
+		"button": {
+			"type": "string",
+			"default": ""
+		},
+		"featured": {
+			"type": "number",
+			"default": 0
+		},
+		"settings": {
+			"type": "string",
+			"default": "{}"
+		},
+		"edit_mode": {
+			"type": "boolean",
+			"default": true
+		},
+		"parent": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"customClassName": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [
+		"dashicons",
+		"file:./editor.css"
+	]
+}
